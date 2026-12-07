@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 23d6fd3697e0491eb80aa4d3608a42e6, type: 3}
   m_Name: DashEditorConfig
-  m_EditorClassIdentifier: 
+  m_EditorClassIdentifier: Dash::Dash.DashEditorConfig
   theme: {fileID: 11400000, guid: 57973b3e685b2c549a4573338314990f, type: 2}
   lastUsedVersion: 0
   _editingRootGraph: {fileID: 0}

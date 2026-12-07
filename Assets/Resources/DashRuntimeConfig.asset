@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5bb50743a58c4710adbcd6ca524c96d0, type: 3}
   m_Name: DashRuntimeConfig
-  m_EditorClassIdentifier: 
+  m_EditorClassIdentifier: Dash::Dash.DashRuntimeConfig
   enableCustomExpressionClasses: 0
   allowAttributeTypeChange: 0
   packageVersion: 

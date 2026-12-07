@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8749a976a9f24668871a4f425b61ec6d, type: 3}
   m_Name: DashTheme
-  m_EditorClassIdentifier: 
+  m_EditorClassIdentifier: Dash::Dash.Editor.Theme
   ParameterColor: {r: 0.5, g: 1, b: 1, a: 1}
   NodeExecutingColor: {r: 0, g: 1, b: 1, a: 1}
   NodeSelectedColor: {r: 0, g: 1, b: 0, a: 1}
